@@ -1,0 +1,79 @@
+[
+  {
+    "op": "input",
+    "mod_b": 22.21,
+    "noise": 70.56,
+    "ratio": 0.315,
+    "gain": 1.0
+  },
+  {
+    "op": "gauss σ=1",
+    "mod_b": 22.17,
+    "noise": 15.16,
+    "ratio": 1.463,
+    "gain": 0.998
+  },
+  {
+    "op": "gauss σ=2",
+    "mod_b": 22.04,
+    "noise": 4.28,
+    "ratio": 5.154,
+    "gain": 0.992
+  },
+  {
+    "op": "gauss σ=4",
+    "mod_b": 21.55,
+    "noise": 0.81,
+    "ratio": 26.636,
+    "gain": 0.97
+  },
+  {
+    "op": "gauss σ=8",
+    "mod_b": 19.96,
+    "noise": 0.14,
+    "ratio": 138.499,
+    "gain": 0.898
+  },
+  {
+    "op": "gauss σ=12",
+    "mod_b": 18.01,
+    "noise": 0.06,
+    "ratio": 293.188,
+    "gain": 0.811
+  },
+  {
+    "op": "median 3x3",
+    "mod_b": 32.65,
+    "noise": 30.9,
+    "ratio": 1.057,
+    "gain": 1.47
+  },
+  {
+    "op": "median 5x5",
+    "mod_b": 35.66,
+    "noise": 15.94,
+    "ratio": 2.238,
+    "gain": 1.605
+  },
+  {
+    "op": "median 9x9",
+    "mod_b": 36.97,
+    "noise": 7.09,
+    "ratio": 5.218,
+    "gain": 1.664
+  },
+  {
+    "op": "mean box 5x5",
+    "mod_b": 22.12,
+    "noise": 9.02,
+    "ratio": 2.452,
+    "gain": 0.996
+  },
+  {
+    "op": "mean box 9x9",
+    "mod_b": 21.92,
+    "noise": 3.67,
+    "ratio": 5.973,
+    "gain": 0.987
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "pair": "ideal/00",
+    "sigma_white_in": 71.68,
+    "sigma_white_out": 6.28,
+    "b_in": 70.43,
+    "b_out": 95.67,
+    "V_in": 0.6,
+    "V_out": 0.7145,
+    "fringe_struct_ncc": 0.4548
+  },
+  {
+    "pair": "ideal/01",
+    "sigma_white_in": 69.91,
+    "sigma_white_out": 5.6,
+    "b_in": 52.45,
+    "b_out": 77.13,
+    "V_in": 0.4509,
+    "V_out": 0.5421,
+    "fringe_struct_ncc": 0.4386
+  },
+  {
+    "pair": "ideal/02",
+    "sigma_white_in": 71.21,
+    "sigma_white_out": 6.63,
+    "b_in": 66.56,
+    "b_out": 89.51,
+    "V_in": 0.5743,
+    "V_out": 0.6452,
+    "fringe_struct_ncc": 0.3778
+  },
+  {
+    "pair": "ideal/03",
+    "sigma_white_in": 69.48,
+    "sigma_white_out": 6.58,
+    "b_in": 68.69,
+    "b_out": 84.34,
+    "V_in": 0.5936,
+    "V_out": 0.6529,
+    "fringe_struct_ncc": 0.4359
+  },
+  {
+    "pair": "ideal/04",
+    "sigma_white_in": 72.64,
+    "sigma_white_out": 6.83,
+    "b_in": 58.37,
+    "b_out": 91.01,
+    "V_in": 0.5084,
+    "V_out": 0.721,
+    "fringe_struct_ncc": 0.4353
+  },
+  {
+    "pair": "ideal/05",
+    "sigma_white_in": 69.25,
+    "sigma_white_out": 6.78,
+    "b_in": 54.08,
+    "b_out": 74.86,
+    "V_in": 0.4692,
+    "V_out": 0.5749,
+    "fringe_struct_ncc": 0.4358
+  },
+  {
+    "pair": "noisy/01",
+    "sigma_white_in": 72.98,
+    "sigma_white_out": 5.33,
+    "b_in": 22.21,
+    "b_out": 78.4,
+    "V_in": 0.1894,
+    "V_out": 0.7557,
+    "fringe_struct_ncc": 0.3611
+  },
+  {
+    "pair": "noisy/3",
+    "sigma_white_in": 79.18,
+    "sigma_white_out": 7.25,
+    "b_in": 23.12,
+    "b_out": 112.44,
+    "V_in": 0.1977,
+    "V_out": 0.9571,
+    "fringe_struct_ncc": 0.2993
+  }
+]

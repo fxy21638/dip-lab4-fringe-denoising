@@ -1,0 +1,152 @@
+[
+  {
+    "group": "noisy",
+    "file": "01-1.bmp",
+    "block_ratio_x": 1.006,
+    "block_ratio_y": 1.007
+  },
+  {
+    "group": "noisy",
+    "file": "01.bmp",
+    "block_ratio_x": 1.001,
+    "block_ratio_y": 1.001
+  },
+  {
+    "group": "noisy",
+    "file": "10.bmp",
+    "block_ratio_x": 1.01,
+    "block_ratio_y": 0.996
+  },
+  {
+    "group": "noisy",
+    "file": "11.bmp",
+    "block_ratio_x": 0.995,
+    "block_ratio_y": 1.0
+  },
+  {
+    "group": "noisy",
+    "file": "12.bmp",
+    "block_ratio_x": 0.996,
+    "block_ratio_y": 0.998
+  },
+  {
+    "group": "noisy",
+    "file": "2.bmp",
+    "block_ratio_x": 1.0,
+    "block_ratio_y": 1.0
+  },
+  {
+    "group": "noisy",
+    "file": "3-1.bmp",
+    "block_ratio_x": 0.997,
+    "block_ratio_y": 1.006
+  },
+  {
+    "group": "noisy",
+    "file": "3.bmp",
+    "block_ratio_x": 1.001,
+    "block_ratio_y": 1.001
+  },
+  {
+    "group": "noisy",
+    "file": "5.bmp",
+    "block_ratio_x": 1.001,
+    "block_ratio_y": 0.999
+  },
+  {
+    "group": "noisy",
+    "file": "6.bmp",
+    "block_ratio_x": 0.999,
+    "block_ratio_y": 1.002
+  },
+  {
+    "group": "noisy",
+    "file": "7.bmp",
+    "block_ratio_x": 1.001,
+    "block_ratio_y": 1.001
+  },
+  {
+    "group": "noisy",
+    "file": "8.bmp",
+    "block_ratio_x": 1.001,
+    "block_ratio_y": 0.999
+  },
+  {
+    "group": "noisy",
+    "file": "9.bmp",
+    "block_ratio_x": 0.995,
+    "block_ratio_y": 1.0
+  },
+  {
+    "group": "ideal",
+    "file": "00-1.bmp",
+    "block_ratio_x": 1.007,
+    "block_ratio_y": 1.008
+  },
+  {
+    "group": "ideal",
+    "file": "00.bmp",
+    "block_ratio_x": 1.0,
+    "block_ratio_y": 1.0
+  },
+  {
+    "group": "ideal",
+    "file": "01-1.bmp",
+    "block_ratio_x": 1.004,
+    "block_ratio_y": 1.002
+  },
+  {
+    "group": "ideal",
+    "file": "01.bmp",
+    "block_ratio_x": 1.001,
+    "block_ratio_y": 1.002
+  },
+  {
+    "group": "ideal",
+    "file": "02-1.bmp",
+    "block_ratio_x": 0.982,
+    "block_ratio_y": 0.991
+  },
+  {
+    "group": "ideal",
+    "file": "02.bmp",
+    "block_ratio_x": 0.999,
+    "block_ratio_y": 0.998
+  },
+  {
+    "group": "ideal",
+    "file": "03-1.bmp",
+    "block_ratio_x": 0.999,
+    "block_ratio_y": 0.998
+  },
+  {
+    "group": "ideal",
+    "file": "03.bmp",
+    "block_ratio_x": 1.002,
+    "block_ratio_y": 0.998
+  },
+  {
+    "group": "ideal",
+    "file": "04-1.bmp",
+    "block_ratio_x": 0.999,
+    "block_ratio_y": 0.986
+  },
+  {
+    "group": "ideal",
+    "file": "04.bmp",
+    "block_ratio_x": 0.998,
+    "block_ratio_y": 1.001
+  },
+  {
+    "group": "ideal",
+    "file": "05-1.bmp",
+    "block_ratio_x": 1.0,
+    "block_ratio_y": 0.992
+  },
+  {
+    "group": "ideal",
+    "file": "05.bmp",
+    "block_ratio_x": 1.001,
+    "block_ratio_y": 1.001
+  }
+]

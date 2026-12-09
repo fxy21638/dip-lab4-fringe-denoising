@@ -1,0 +1,652 @@
+[
+  {
+    "name": "01-1.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 254.0,
+    "mean": 109.185,
+    "std": 73.406,
+    "median": 94.0,
+    "p1": 2.0,
+    "p99": 252.0,
+    "p999": 254.0,
+    "n_unique": 255,
+    "saturated_frac": 0.00876,
+    "group": "noisy"
+  },
+  {
+    "name": "01.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 118.009,
+    "std": 73.428,
+    "median": 115.0,
+    "p1": 0.0,
+    "p99": 248.0,
+    "p999": 254.0,
+    "n_unique": 256,
+    "saturated_frac": 0.05486,
+    "group": "noisy"
+  },
+  {
+    "name": "10.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 126.971,
+    "std": 76.979,
+    "median": 126.0,
+    "p1": 2.0,
+    "p99": 253.0,
+    "p999": 255.0,
+    "n_unique": 256,
+    "saturated_frac": 0.0093,
+    "group": "noisy"
+  },
+  {
+    "name": "11.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 128.14,
+    "std": 76.484,
+    "median": 129.0,
+    "p1": 2.0,
+    "p99": 253.0,
+    "p999": 255.0,
+    "n_unique": 256,
+    "saturated_frac": 0.00913,
+    "group": "noisy"
+  },
+  {
+    "name": "12.bmp",
+    "mode": "L",
+    "size": [
+      1624,
+      1236
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1236,
+      1624
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 126.294,
+    "std": 76.621,
+    "median": 125.0,
+    "p1": 2.0,
+    "p99": 253.0,
+    "p999": 255.0,
+    "n_unique": 256,
+    "saturated_frac": 0.00943,
+    "group": "noisy"
+  },
+  {
+    "name": "2.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 117.604,
+    "std": 79.321,
+    "median": 113.0,
+    "p1": 0.0,
+    "p99": 251.0,
+    "p999": 255.0,
+    "n_unique": 256,
+    "saturated_frac": 0.05066,
+    "group": "noisy"
+  },
+  {
+    "name": "3-1.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 254.0,
+    "mean": 117.745,
+    "std": 99.914,
+    "median": 99.0,
+    "p1": 0.0,
+    "p99": 254.0,
+    "p999": 254.0,
+    "n_unique": 255,
+    "saturated_frac": 0.03253,
+    "group": "noisy"
+  },
+  {
+    "name": "3.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 118.092,
+    "std": 79.867,
+    "median": 116.0,
+    "p1": 0.0,
+    "p99": 251.0,
+    "p999": 255.0,
+    "n_unique": 256,
+    "saturated_frac": 0.07218,
+    "group": "noisy"
+  },
+  {
+    "name": "5.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 104.238,
+    "std": 81.433,
+    "median": 97.0,
+    "p1": 0.0,
+    "p99": 243.0,
+    "p999": 253.0,
+    "n_unique": 256,
+    "saturated_frac": 0.21213,
+    "group": "noisy"
+  },
+  {
+    "name": "6.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 105.511,
+    "std": 76.106,
+    "median": 97.0,
+    "p1": 0.0,
+    "p99": 245.0,
+    "p999": 254.0,
+    "n_unique": 256,
+    "saturated_frac": 0.15919,
+    "group": "noisy"
+  },
+  {
+    "name": "7.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 127.716,
+    "std": 70.157,
+    "median": 129.0,
+    "p1": 0.0,
+    "p99": 248.0,
+    "p999": 254.0,
+    "n_unique": 256,
+    "saturated_frac": 0.04193,
+    "group": "noisy"
+  },
+  {
+    "name": "8.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 135.268,
+    "std": 63.067,
+    "median": 141.0,
+    "p1": 0.0,
+    "p99": 248.0,
+    "p999": 254.0,
+    "n_unique": 256,
+    "saturated_frac": 0.02404,
+    "group": "noisy"
+  },
+  {
+    "name": "9.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 129.44,
+    "std": 74.941,
+    "median": 131.0,
+    "p1": 2.0,
+    "p99": 253.0,
+    "p999": 255.0,
+    "n_unique": 256,
+    "saturated_frac": 0.00828,
+    "group": "noisy"
+  },
+  {
+    "name": "00-1.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 254.0,
+    "mean": 134.202,
+    "std": 84.645,
+    "median": 142.0,
+    "p1": 1.0,
+    "p99": 253.0,
+    "p999": 254.0,
+    "n_unique": 255,
+    "saturated_frac": 0.01331,
+    "group": "ideal"
+  },
+  {
+    "name": "00.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 120.994,
+    "std": 77.564,
+    "median": 128.0,
+    "p1": 0.0,
+    "p99": 250.0,
+    "p999": 255.0,
+    "n_unique": 256,
+    "saturated_frac": 0.0721,
+    "group": "ideal"
+  },
+  {
+    "name": "01-1.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 254.0,
+    "mean": 138.06,
+    "std": 74.012,
+    "median": 147.0,
+    "p1": 2.0,
+    "p99": 252.0,
+    "p999": 254.0,
+    "n_unique": 255,
+    "saturated_frac": 0.00861,
+    "group": "ideal"
+  },
+  {
+    "name": "01.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 116.758,
+    "std": 72.908,
+    "median": 118.0,
+    "p1": 0.0,
+    "p99": 244.0,
+    "p999": 254.0,
+    "n_unique": 256,
+    "saturated_frac": 0.08276,
+    "group": "ideal"
+  },
+  {
+    "name": "02-1.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 254.0,
+    "mean": 138.056,
+    "std": 83.371,
+    "median": 154.0,
+    "p1": 1.0,
+    "p99": 253.0,
+    "p999": 254.0,
+    "n_unique": 255,
+    "saturated_frac": 0.01233,
+    "group": "ideal"
+  },
+  {
+    "name": "02.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 121.353,
+    "std": 76.629,
+    "median": 128.0,
+    "p1": 0.0,
+    "p99": 248.0,
+    "p999": 254.0,
+    "n_unique": 256,
+    "saturated_frac": 0.08638,
+    "group": "ideal"
+  },
+  {
+    "name": "03-1.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 254.0,
+    "mean": 130.721,
+    "std": 81.074,
+    "median": 135.0,
+    "p1": 1.0,
+    "p99": 253.0,
+    "p999": 254.0,
+    "n_unique": 255,
+    "saturated_frac": 0.01128,
+    "group": "ideal"
+  },
+  {
+    "name": "03.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 121.689,
+    "std": 75.862,
+    "median": 128.0,
+    "p1": 0.0,
+    "p99": 247.0,
+    "p999": 254.0,
+    "n_unique": 256,
+    "saturated_frac": 0.08377,
+    "group": "ideal"
+  },
+  {
+    "name": "04-1.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 254.0,
+    "mean": 125.908,
+    "std": 82.868,
+    "median": 123.0,
+    "p1": 1.0,
+    "p99": 253.0,
+    "p999": 254.0,
+    "n_unique": 255,
+    "saturated_frac": 0.01265,
+    "group": "ideal"
+  },
+  {
+    "name": "04.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 115.615,
+    "std": 75.908,
+    "median": 115.0,
+    "p1": 0.0,
+    "p99": 248.0,
+    "p999": 255.0,
+    "n_unique": 256,
+    "saturated_frac": 0.08704,
+    "group": "ideal"
+  },
+  {
+    "name": "05-1.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 254.0,
+    "mean": 129.572,
+    "std": 78.686,
+    "median": 130.0,
+    "p1": 1.0,
+    "p99": 253.0,
+    "p999": 254.0,
+    "n_unique": 255,
+    "saturated_frac": 0.01113,
+    "group": "ideal"
+  },
+  {
+    "name": "05.bmp",
+    "mode": "L",
+    "size": [
+      1920,
+      1200
+    ],
+    "format": "BMP",
+    "n_frames": 1,
+    "shape": [
+      1200,
+      1920
+    ],
+    "dtype": "uint8",
+    "min": 0.0,
+    "max": 255.0,
+    "mean": 116.553,
+    "std": 72.784,
+    "median": 121.0,
+    "p1": 0.0,
+    "p99": 243.0,
+    "p999": 254.0,
+    "n_unique": 256,
+    "saturated_frac": 0.08572,
+    "group": "ideal"
+  }
+]

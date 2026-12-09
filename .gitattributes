@@ -1,0 +1,16 @@
+# 二进制文件：禁止自动换行转换，避免 Git 误比对
+*.bmp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.rar binary
+*.pyc binary
+
+# 文档与代码：统一 LF（Windows 上编辑器仍可正常工作）
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+
+# Jupyter / PowerShell 保持原样
+*.ps1 text

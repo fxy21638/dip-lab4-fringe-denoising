@@ -1,0 +1,406 @@
+{
+  "sigma": [
+    {
+      "group": "noisy",
+      "file": "01-1.bmp",
+      "std_all": 73.41,
+      "std_outer": 77.56,
+      "std_inner": 62.14,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": 1.48
+    },
+    {
+      "group": "noisy",
+      "file": "01.bmp",
+      "std_all": 73.43,
+      "std_outer": 74.25,
+      "std_inner": 76.37,
+      "sigma_flat": NaN,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "10.bmp",
+      "std_all": 76.98,
+      "std_outer": 76.18,
+      "std_inner": 81.35,
+      "sigma_flat": NaN,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "11.bmp",
+      "std_all": 76.48,
+      "std_outer": 75.94,
+      "std_inner": 85.82,
+      "sigma_flat": 5.93,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "12.bmp",
+      "std_all": 76.62,
+      "std_outer": 79.68,
+      "std_inner": 77.88,
+      "sigma_flat": NaN,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "2.bmp",
+      "std_all": 79.32,
+      "std_outer": 87.69,
+      "std_inner": 79.81,
+      "sigma_flat": NaN,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "3-1.bmp",
+      "std_all": 99.91,
+      "std_outer": 100.38,
+      "std_inner": 108.26,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": 0.74
+    },
+    {
+      "group": "noisy",
+      "file": "3.bmp",
+      "std_all": 79.87,
+      "std_outer": 76.73,
+      "std_inner": 85.97,
+      "sigma_flat": NaN,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "5.bmp",
+      "std_all": 81.43,
+      "std_outer": 85.76,
+      "std_inner": 81.74,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "6.bmp",
+      "std_all": 76.11,
+      "std_outer": 71.03,
+      "std_inner": 82.95,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "7.bmp",
+      "std_all": 70.16,
+      "std_outer": 68.63,
+      "std_inner": 71.87,
+      "sigma_flat": NaN,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "8.bmp",
+      "std_all": 63.07,
+      "std_outer": 48.58,
+      "std_inner": 71.31,
+      "sigma_flat": 25.95,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "noisy",
+      "file": "9.bmp",
+      "std_all": 74.94,
+      "std_outer": 73.31,
+      "std_inner": 79.07,
+      "sigma_flat": 2.97,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "ideal",
+      "file": "00-1.bmp",
+      "std_all": 84.65,
+      "std_outer": 82.3,
+      "std_inner": 90.38,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": 0.0
+    },
+    {
+      "group": "ideal",
+      "file": "00.bmp",
+      "std_all": 77.56,
+      "std_outer": 74.56,
+      "std_inner": 84.04,
+      "sigma_flat": 16.31,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "ideal",
+      "file": "01-1.bmp",
+      "std_all": 74.01,
+      "std_outer": 61.76,
+      "std_inner": 80.91,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": 1.48
+    },
+    {
+      "group": "ideal",
+      "file": "01.bmp",
+      "std_all": 72.91,
+      "std_outer": 73.58,
+      "std_inner": 71.98,
+      "sigma_flat": 20.76,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "ideal",
+      "file": "02-1.bmp",
+      "std_all": 83.37,
+      "std_outer": 81.66,
+      "std_inner": 74.5,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": 1.48
+    },
+    {
+      "group": "ideal",
+      "file": "02.bmp",
+      "std_all": 76.63,
+      "std_outer": 74.37,
+      "std_inner": 69.01,
+      "sigma_flat": 17.79,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "ideal",
+      "file": "03-1.bmp",
+      "std_all": 81.07,
+      "std_outer": 76.64,
+      "std_inner": 54.36,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": 1.48
+    },
+    {
+      "group": "ideal",
+      "file": "03.bmp",
+      "std_all": 75.86,
+      "std_outer": 73.93,
+      "std_inner": 60.77,
+      "sigma_flat": 14.08,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "ideal",
+      "file": "04-1.bmp",
+      "std_all": 82.87,
+      "std_outer": 75.93,
+      "std_inner": 91.09,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": 1.48
+    },
+    {
+      "group": "ideal",
+      "file": "04.bmp",
+      "std_all": 75.91,
+      "std_outer": 73.81,
+      "std_inner": 87.72,
+      "sigma_flat": 17.79,
+      "sigma_flat_outer": NaN
+    },
+    {
+      "group": "ideal",
+      "file": "05-1.bmp",
+      "std_all": 78.69,
+      "std_outer": 78.51,
+      "std_inner": 72.18,
+      "sigma_flat": 0.0,
+      "sigma_flat_outer": 0.0
+    },
+    {
+      "group": "ideal",
+      "file": "05.bmp",
+      "std_all": 72.78,
+      "std_outer": 74.07,
+      "std_inner": 66.37,
+      "sigma_flat": 19.27,
+      "sigma_flat_outer": NaN
+    }
+  ],
+  "clipping": [
+    {
+      "group": "noisy",
+      "file": "01-1.bmp",
+      "zero_pct": 0.44,
+      "top_pct": 0.44,
+      "max": 254
+    },
+    {
+      "group": "noisy",
+      "file": "01.bmp",
+      "zero_pct": 5.41,
+      "top_pct": 0.08,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "10.bmp",
+      "zero_pct": 0.46,
+      "top_pct": 0.47,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "11.bmp",
+      "zero_pct": 0.45,
+      "top_pct": 0.46,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "12.bmp",
+      "zero_pct": 0.47,
+      "top_pct": 0.48,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "2.bmp",
+      "zero_pct": 4.9,
+      "top_pct": 0.17,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "3-1.bmp",
+      "zero_pct": 1.63,
+      "top_pct": 1.62,
+      "max": 254
+    },
+    {
+      "group": "noisy",
+      "file": "3.bmp",
+      "zero_pct": 7.08,
+      "top_pct": 0.14,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "5.bmp",
+      "zero_pct": 21.19,
+      "top_pct": 0.03,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "6.bmp",
+      "zero_pct": 15.88,
+      "top_pct": 0.04,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "7.bmp",
+      "zero_pct": 4.13,
+      "top_pct": 0.06,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "8.bmp",
+      "zero_pct": 2.33,
+      "top_pct": 0.07,
+      "max": 255
+    },
+    {
+      "group": "noisy",
+      "file": "9.bmp",
+      "zero_pct": 0.41,
+      "top_pct": 0.42,
+      "max": 255
+    },
+    {
+      "group": "ideal",
+      "file": "00-1.bmp",
+      "zero_pct": 0.66,
+      "top_pct": 0.67,
+      "max": 254
+    },
+    {
+      "group": "ideal",
+      "file": "00.bmp",
+      "zero_pct": 7.09,
+      "top_pct": 0.12,
+      "max": 255
+    },
+    {
+      "group": "ideal",
+      "file": "01-1.bmp",
+      "zero_pct": 0.43,
+      "top_pct": 0.43,
+      "max": 254
+    },
+    {
+      "group": "ideal",
+      "file": "01.bmp",
+      "zero_pct": 8.22,
+      "top_pct": 0.06,
+      "max": 255
+    },
+    {
+      "group": "ideal",
+      "file": "02-1.bmp",
+      "zero_pct": 0.62,
+      "top_pct": 0.62,
+      "max": 254
+    },
+    {
+      "group": "ideal",
+      "file": "02.bmp",
+      "zero_pct": 8.55,
+      "top_pct": 0.09,
+      "max": 255
+    },
+    {
+      "group": "ideal",
+      "file": "03-1.bmp",
+      "zero_pct": 0.57,
+      "top_pct": 0.56,
+      "max": 254
+    },
+    {
+      "group": "ideal",
+      "file": "03.bmp",
+      "zero_pct": 8.3,
+      "top_pct": 0.08,
+      "max": 255
+    },
+    {
+      "group": "ideal",
+      "file": "04-1.bmp",
+      "zero_pct": 0.64,
+      "top_pct": 0.63,
+      "max": 254
+    },
+    {
+      "group": "ideal",
+      "file": "04.bmp",
+      "zero_pct": 8.6,
+      "top_pct": 0.1,
+      "max": 255
+    },
+    {
+      "group": "ideal",
+      "file": "05-1.bmp",
+      "zero_pct": 0.56,
+      "top_pct": 0.55,
+      "max": 254
+    },
+    {
+      "group": "ideal",
+      "file": "05.bmp",
+      "zero_pct": 8.51,
+      "top_pct": 0.06,
+      "max": 255
+    }
+  ]
+}

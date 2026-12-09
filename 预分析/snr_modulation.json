@@ -1,0 +1,252 @@
+[
+  {
+    "group": "noisy",
+    "file": "01-1.bmp",
+    "bg_sd": 77.69,
+    "kurt": 2.179,
+    "mod_b": 75.68,
+    "snr_db": -0.23,
+    "roi_frac": 0.7439,
+    "visibility": 0.7295
+  },
+  {
+    "group": "noisy",
+    "file": "01.bmp",
+    "bg_sd": 74.25,
+    "kurt": 1.793,
+    "mod_b": 26.1,
+    "snr_db": -9.08,
+    "roi_frac": 0.1166,
+    "visibility": 0.2226
+  },
+  {
+    "group": "noisy",
+    "file": "10.bmp",
+    "bg_sd": 74.86,
+    "kurt": 1.766,
+    "mod_b": 56.22,
+    "snr_db": -2.49,
+    "roi_frac": 0.3567,
+    "visibility": 0.4429
+  },
+  {
+    "group": "noisy",
+    "file": "11.bmp",
+    "bg_sd": 74.31,
+    "kurt": 1.79,
+    "mod_b": 62.76,
+    "snr_db": -1.47,
+    "roi_frac": 0.3286,
+    "visibility": 0.4895
+  },
+  {
+    "group": "noisy",
+    "file": "12.bmp",
+    "bg_sd": 77.82,
+    "kurt": 1.682,
+    "mod_b": 49.45,
+    "snr_db": -3.94,
+    "roi_frac": 0.4439,
+    "visibility": 0.3915
+  },
+  {
+    "group": "noisy",
+    "file": "2.bmp",
+    "bg_sd": 88.51,
+    "kurt": 1.434,
+    "mod_b": 31.42,
+    "snr_db": -9.0,
+    "roi_frac": 0.234,
+    "visibility": 0.2669
+  },
+  {
+    "group": "noisy",
+    "file": "3-1.bmp",
+    "bg_sd": 102.12,
+    "kurt": 1.181,
+    "mod_b": 111.1,
+    "snr_db": 0.73,
+    "roi_frac": 0.8223,
+    "visibility": 0.9457
+  },
+  {
+    "group": "noisy",
+    "file": "3.bmp",
+    "bg_sd": 76.94,
+    "kurt": 1.709,
+    "mod_b": 26.21,
+    "snr_db": -9.35,
+    "roi_frac": 0.2037,
+    "visibility": 0.2242
+  },
+  {
+    "group": "noisy",
+    "file": "5.bmp",
+    "bg_sd": 85.46,
+    "kurt": 1.455,
+    "mod_b": 44.65,
+    "snr_db": -5.64,
+    "roi_frac": 0.3469,
+    "visibility": 0.4224
+  },
+  {
+    "group": "noisy",
+    "file": "6.bmp",
+    "bg_sd": 71.59,
+    "kurt": 1.884,
+    "mod_b": 42.55,
+    "snr_db": -4.52,
+    "roi_frac": 0.3751,
+    "visibility": 0.4039
+  },
+  {
+    "group": "noisy",
+    "file": "7.bmp",
+    "bg_sd": 68.52,
+    "kurt": 2.112,
+    "mod_b": 25.16,
+    "snr_db": -8.7,
+    "roi_frac": 0.2182,
+    "visibility": 0.1957
+  },
+  {
+    "group": "noisy",
+    "file": "8.bmp",
+    "bg_sd": 48.5,
+    "kurt": 3.559,
+    "mod_b": 27.69,
+    "snr_db": -4.87,
+    "roi_frac": 0.4341,
+    "visibility": 0.1967
+  },
+  {
+    "group": "noisy",
+    "file": "9.bmp",
+    "bg_sd": 73.36,
+    "kurt": 1.815,
+    "mod_b": 62.7,
+    "snr_db": -1.36,
+    "roi_frac": 0.4523,
+    "visibility": 0.4877
+  },
+  {
+    "group": "ideal",
+    "file": "00-1.bmp",
+    "bg_sd": 82.14,
+    "kurt": 1.602,
+    "mod_b": 93.03,
+    "snr_db": 1.08,
+    "roi_frac": 0.7986,
+    "visibility": 0.6947
+  },
+  {
+    "group": "ideal",
+    "file": "00.bmp",
+    "bg_sd": 74.53,
+    "kurt": 1.782,
+    "mod_b": 69.48,
+    "snr_db": -0.61,
+    "roi_frac": 0.2621,
+    "visibility": 0.5918
+  },
+  {
+    "group": "ideal",
+    "file": "01-1.bmp",
+    "bg_sd": 60.57,
+    "kurt": 2.84,
+    "mod_b": 73.15,
+    "snr_db": 1.64,
+    "roi_frac": 0.8157,
+    "visibility": 0.5141
+  },
+  {
+    "group": "ideal",
+    "file": "01.bmp",
+    "bg_sd": 73.48,
+    "kurt": 1.815,
+    "mod_b": 52.93,
+    "snr_db": -2.85,
+    "roi_frac": 0.1714,
+    "visibility": 0.4551
+  },
+  {
+    "group": "ideal",
+    "file": "02-1.bmp",
+    "bg_sd": 81.87,
+    "kurt": 1.527,
+    "mod_b": 86.34,
+    "snr_db": 0.46,
+    "roi_frac": 0.7958,
+    "visibility": 0.6224
+  },
+  {
+    "group": "ideal",
+    "file": "02.bmp",
+    "bg_sd": 74.38,
+    "kurt": 1.778,
+    "mod_b": 66.02,
+    "snr_db": -1.04,
+    "roi_frac": 0.2385,
+    "visibility": 0.5697
+  },
+  {
+    "group": "ideal",
+    "file": "03-1.bmp",
+    "bg_sd": 75.66,
+    "kurt": 1.862,
+    "mod_b": 81.73,
+    "snr_db": 0.67,
+    "roi_frac": 0.7885,
+    "visibility": 0.6327
+  },
+  {
+    "group": "ideal",
+    "file": "03.bmp",
+    "bg_sd": 73.87,
+    "kurt": 1.8,
+    "mod_b": 67.91,
+    "snr_db": -0.73,
+    "roi_frac": 0.2458,
+    "visibility": 0.5869
+  },
+  {
+    "group": "ideal",
+    "file": "04-1.bmp",
+    "bg_sd": 76.02,
+    "kurt": 1.73,
+    "mod_b": 84.59,
+    "snr_db": 0.93,
+    "roi_frac": 0.7934,
+    "visibility": 0.6702
+  },
+  {
+    "group": "ideal",
+    "file": "04.bmp",
+    "bg_sd": 73.81,
+    "kurt": 1.798,
+    "mod_b": 58.21,
+    "snr_db": -2.06,
+    "roi_frac": 0.1968,
+    "visibility": 0.5069
+  },
+  {
+    "group": "ideal",
+    "file": "05-1.bmp",
+    "bg_sd": 78.67,
+    "kurt": 1.631,
+    "mod_b": 72.86,
+    "snr_db": -0.67,
+    "roi_frac": 0.7508,
+    "visibility": 0.5596
+  },
+  {
+    "group": "ideal",
+    "file": "05.bmp",
+    "bg_sd": 74.04,
+    "kurt": 1.791,
+    "mod_b": 54.28,
+    "snr_db": -2.7,
+    "roi_frac": 0.1813,
+    "visibility": 0.4709
+  }
+]
