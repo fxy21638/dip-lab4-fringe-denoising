@@ -1,0 +1,152 @@
+{
+  "params": {
+    "med_k": 3,
+    "bg_sigma": 80.0,
+    "theta_sigma": 6.0,
+    "n_ang": 12,
+    "sig_long": 12.0,
+    "sig_short": 1.0,
+    "power": 4.0,
+    "extras": []
+  },
+  "records": [
+    {
+      "image": "01",
+      "shape": [
+        1200,
+        1920
+      ],
+      "clip_frac": 0.0567,
+      "stages": [
+        {
+          "stage": "输入",
+          "sigma_white": 72.98,
+          "plateau": 0.0,
+          "fine": 14.82
+        },
+        {
+          "stage": "① 掩膜中值3",
+          "sigma_white": 12.66,
+          "plateau": 0.0,
+          "fine": 17.53
+        },
+        {
+          "stage": "② 背景bg",
+          "sigma_white": 0.0,
+          "plateau": 1.0,
+          "fine": 0.53
+        },
+        {
+          "stage": "② 残余m",
+          "sigma_white": 12.66,
+          "plateau": 0.0,
+          "fine": 17.6
+        },
+        {
+          "stage": "③ ①②③输出",
+          "sigma_white": 0.07,
+          "plateau": 0.0039,
+          "fine": 3.08
+        },
+        {
+          "stage": "基线 ①+高斯σ4",
+          "sigma_white": 0.0,
+          "plateau": 0.0141,
+          "fine": 2.71
+        }
+      ]
+    },
+    {
+      "image": "5",
+      "shape": [
+        1200,
+        1920
+      ],
+      "clip_frac": 0.2129,
+      "stages": [
+        {
+          "stage": "输入",
+          "sigma_white": 79.59,
+          "plateau": 0.0019,
+          "fine": 15.72
+        },
+        {
+          "stage": "① 掩膜中值3",
+          "sigma_white": 14.85,
+          "plateau": 0.0002,
+          "fine": 20.05
+        },
+        {
+          "stage": "② 背景bg",
+          "sigma_white": 0.0,
+          "plateau": 1.0,
+          "fine": 0.2
+        },
+        {
+          "stage": "② 残余m",
+          "sigma_white": 14.85,
+          "plateau": 0.0002,
+          "fine": 20.0
+        },
+        {
+          "stage": "③ ①②③输出",
+          "sigma_white": 0.08,
+          "plateau": 0.0017,
+          "fine": 3.48
+        },
+        {
+          "stage": "基线 ①+高斯σ4",
+          "sigma_white": 0.0,
+          "plateau": 0.0085,
+          "fine": 3.06
+        }
+      ]
+    },
+    {
+      "image": "9",
+      "shape": [
+        1200,
+        1920
+      ],
+      "clip_frac": 0.0165,
+      "stages": [
+        {
+          "stage": "输入",
+          "sigma_white": 23.06,
+          "plateau": 0.0,
+          "fine": 32.65
+        },
+        {
+          "stage": "① 掩膜中值3",
+          "sigma_white": 11.61,
+          "plateau": 0.0,
+          "fine": 32.46
+        },
+        {
+          "stage": "② 背景bg",
+          "sigma_white": 0.0,
+          "plateau": 1.0,
+          "fine": 0.3
+        },
+        {
+          "stage": "② 残余m",
+          "sigma_white": 11.61,
+          "plateau": 0.0,
+          "fine": 32.7
+        },
+        {
+          "stage": "③ ①②③输出",
+          "sigma_white": 0.09,
+          "plateau": 0.004,
+          "fine": 6.18
+        },
+        {
+          "stage": "基线 ①+高斯σ4",
+          "sigma_white": 0.01,
+          "plateau": 0.0023,
+          "fine": 5.49
+        }
+      ]
+    }
+  ]
+}

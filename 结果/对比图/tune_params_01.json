@@ -1,0 +1,114 @@
+[
+  {
+    "name": "双边 σc60 σs3",
+    "sigma_white": 51.13,
+    "noise_bg": 9.8,
+    "detail_fg": 9.64,
+    "plateau": 0.0
+  },
+  {
+    "name": "双边 σc120 σs3",
+    "sigma_white": 23.1,
+    "noise_bg": 5.06,
+    "detail_fg": 5.13,
+    "plateau": 0.0
+  },
+  {
+    "name": "双边 σc180 σs5",
+    "sigma_white": 11.6,
+    "noise_bg": 3.28,
+    "detail_fg": 3.26,
+    "plateau": 0.0
+  },
+  {
+    "name": "双边 σc240 σs5",
+    "sigma_white": 6.76,
+    "noise_bg": 2.82,
+    "detail_fg": 2.78,
+    "plateau": 0.0
+  },
+  {
+    "name": "NLM h=100",
+    "sigma_white": 3.63,
+    "noise_bg": 2.3,
+    "detail_fg": 2.37,
+    "plateau": 0.0
+  },
+  {
+    "name": "NLM h=150",
+    "sigma_white": 1.57,
+    "noise_bg": 2.26,
+    "detail_fg": 2.3,
+    "plateau": 0.0
+  },
+  {
+    "name": "NLM h=220",
+    "sigma_white": 0.68,
+    "noise_bg": 2.27,
+    "detail_fg": 2.29,
+    "plateau": 0.0
+  },
+  {
+    "name": "①→NLM h40",
+    "sigma_white": 0.4,
+    "noise_bg": 6.0,
+    "detail_fg": 7.16,
+    "plateau": 0.0001
+  },
+  {
+    "name": "①→NLM h60",
+    "sigma_white": 0.19,
+    "noise_bg": 3.87,
+    "detail_fg": 4.59,
+    "plateau": 0.0002
+  },
+  {
+    "name": "①→NLM h80",
+    "sigma_white": 0.12,
+    "noise_bg": 3.18,
+    "detail_fg": 3.59,
+    "plateau": 0.0003
+  },
+  {
+    "name": "TV w=0.20",
+    "sigma_white": 3.0,
+    "noise_bg": 7.7,
+    "detail_fg": 7.67,
+    "plateau": 0.0005
+  },
+  {
+    "name": "TV w=0.35",
+    "sigma_white": 2.89,
+    "noise_bg": 10.95,
+    "detail_fg": 10.76,
+    "plateau": 0.0
+  },
+  {
+    "name": "导向 r8 eps.05",
+    "sigma_white": 45.95,
+    "noise_bg": 9.37,
+    "detail_fg": 9.13,
+    "plateau": 0.0
+  },
+  {
+    "name": "导向 r12 eps.20",
+    "sigma_white": 21.7,
+    "noise_bg": 4.46,
+    "detail_fg": 4.38,
+    "plateau": 0.0
+  },
+  {
+    "name": "导向 r16 eps.40",
+    "sigma_white": 12.75,
+    "noise_bg": 2.63,
+    "detail_fg": 2.59,
+    "plateau": 0.0
+  },
+  {
+    "name": "中值 7×7",
+    "sigma_white": 3.82,
+    "noise_bg": 11.75,
+    "detail_fg": 11.06,
+    "plateau": 0.001
+  }
+]

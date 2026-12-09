@@ -1,0 +1,262 @@
+{
+  "image": "01",
+  "window": [
+    785,
+    1050,
+    384
+  ],
+  "rows": [
+    {
+      "name": "均值 3×3",
+      "fam": "S",
+      "sec": 0.01,
+      "sigma_white": 5.41,
+      "noise_bg": 13.12,
+      "detail_fg": 12.85,
+      "plateau": 0.0
+    },
+    {
+      "name": "均值 5×5",
+      "fam": "S",
+      "sec": 0.01,
+      "sigma_white": 1.95,
+      "noise_bg": 10.22,
+      "detail_fg": 10.06,
+      "plateau": 0.0
+    },
+    {
+      "name": "高斯 σ=1",
+      "fam": "S",
+      "sec": 0.01,
+      "sigma_white": 1.77,
+      "noise_bg": 12.41,
+      "detail_fg": 12.17,
+      "plateau": 0.0
+    },
+    {
+      "name": "高斯 σ=2",
+      "fam": "S",
+      "sec": 0.02,
+      "sigma_white": 0.07,
+      "noise_bg": 7.7,
+      "detail_fg": 7.6,
+      "plateau": 0.0
+    },
+    {
+      "name": "高斯 σ=4",
+      "fam": "S",
+      "sec": 0.03,
+      "sigma_white": 0.0,
+      "noise_bg": 2.12,
+      "detail_fg": 2.17,
+      "plateau": 0.0256
+    },
+    {
+      "name": "中值 3×3",
+      "fam": "S",
+      "sec": 0.11,
+      "sigma_white": 14.1,
+      "noise_bg": 19.18,
+      "detail_fg": 18.08,
+      "plateau": 0.0
+    },
+    {
+      "name": "中值 5×5",
+      "fam": "S",
+      "sec": 0.36,
+      "sigma_white": 6.32,
+      "noise_bg": 16.25,
+      "detail_fg": 15.22,
+      "plateau": 0.0001
+    },
+    {
+      "name": "中值 11×11（复刻老师）",
+      "fam": "S",
+      "sec": 1.34,
+      "sigma_white": 2.01,
+      "noise_bg": 5.77,
+      "detail_fg": 5.4,
+      "plateau": 0.0137
+    },
+    {
+      "name": "Wiener 7×7",
+      "fam": "S",
+      "sec": 0.08,
+      "sigma_white": 6.02,
+      "noise_bg": 7.89,
+      "detail_fg": 8.04,
+      "plateau": 0.0
+    },
+    {
+      "name": "双边 σc25 σs3",
+      "fam": "S",
+      "sec": 3.54,
+      "sigma_white": 68.94,
+      "noise_bg": 13.74,
+      "detail_fg": 13.39,
+      "plateau": 0.0
+    },
+    {
+      "name": "NLM 直接",
+      "fam": "S",
+      "sec": 1.07,
+      "sigma_white": 7.49,
+      "noise_bg": 2.57,
+      "detail_fg": 2.71,
+      "plateau": 0.0
+    },
+    {
+      "name": "TV 全变差 w=.12",
+      "fam": "S",
+      "sec": 0.78,
+      "sigma_white": 14.71,
+      "noise_bg": 12.29,
+      "detail_fg": 11.95,
+      "plateau": 0.0
+    },
+    {
+      "name": "Perona-Malik",
+      "fam": "S",
+      "sec": 0.58,
+      "sigma_white": 12.56,
+      "noise_bg": 15.18,
+      "detail_fg": 14.81,
+      "plateau": 0.0
+    },
+    {
+      "name": "小波 BayesShrink",
+      "fam": "S",
+      "sec": 0.66,
+      "sigma_white": 0.01,
+      "noise_bg": 4.24,
+      "detail_fg": 4.26,
+      "plateau": 0.0022
+    },
+    {
+      "name": "导向滤波 r4 eps.01",
+      "fam": "S",
+      "sec": 0.1,
+      "sigma_white": 65.67,
+      "noise_bg": 13.42,
+      "detail_fg": 13.09,
+      "plateau": 0.0
+    },
+    {
+      "name": "中值3 → 高斯4",
+      "fam": "C",
+      "sec": 0.13,
+      "sigma_white": 0.0,
+      "noise_bg": 2.9,
+      "detail_fg": 2.86,
+      "plateau": 0.0109
+    },
+    {
+      "name": "中值3 → 均值3",
+      "fam": "C",
+      "sec": 0.12,
+      "sigma_white": 1.6,
+      "noise_bg": 17.01,
+      "detail_fg": 16.06,
+      "plateau": 0.0
+    },
+    {
+      "name": "中值5 → 高斯2",
+      "fam": "C",
+      "sec": 0.35,
+      "sigma_white": 0.04,
+      "noise_bg": 9.16,
+      "detail_fg": 8.63,
+      "plateau": 0.0001
+    },
+    {
+      "name": "高斯2 → 中值5",
+      "fam": "C",
+      "sec": 0.3,
+      "sigma_white": 0.51,
+      "noise_bg": 6.11,
+      "detail_fg": 6.1,
+      "plateau": 0.0006
+    },
+    {
+      "name": "中值3 → 双边",
+      "fam": "C",
+      "sec": 1.44,
+      "sigma_white": 8.84,
+      "noise_bg": 11.91,
+      "detail_fg": 11.75,
+      "plateau": 0.0
+    },
+    {
+      "name": "中值3 → NLM",
+      "fam": "C",
+      "sec": 1.04,
+      "sigma_white": 0.31,
+      "noise_bg": 5.26,
+      "detail_fg": 5.79,
+      "plateau": 0.0001
+    },
+    {
+      "name": "中值3 → 小波",
+      "fam": "C",
+      "sec": 0.58,
+      "sigma_white": 0.01,
+      "noise_bg": 5.82,
+      "detail_fg": 5.57,
+      "plateau": 0.001
+    },
+    {
+      "name": "① 掩膜中值3",
+      "fam": "O",
+      "sec": 0.0,
+      "sigma_white": 12.83,
+      "noise_bg": 17.84,
+      "detail_fg": 17.75,
+      "plateau": 0.0
+    },
+    {
+      "name": "① → 高斯σ4",
+      "fam": "O",
+      "sec": 0.03,
+      "sigma_white": 0.0,
+      "noise_bg": 2.74,
+      "detail_fg": 2.8,
+      "plateau": 0.0139
+    },
+    {
+      "name": "①②③ 门控 L=4",
+      "fam": "O",
+      "sec": 0.74,
+      "sigma_white": 0.06,
+      "noise_bg": 2.86,
+      "detail_fg": 7.67,
+      "plateau": 0.0044
+    },
+    {
+      "name": "①②③ 门控 L=6",
+      "fam": "O",
+      "sec": 0.77,
+      "sigma_white": 0.04,
+      "noise_bg": 2.77,
+      "detail_fg": 5.6,
+      "plateau": 0.0052
+    },
+    {
+      "name": "①②③ 门控 L=8",
+      "fam": "O",
+      "sec": 0.79,
+      "sigma_white": 0.03,
+      "noise_bg": 2.72,
+      "detail_fg": 4.44,
+      "plateau": 0.0061
+    },
+    {
+      "name": "① → NLM h50",
+      "fam": "O",
+      "sec": 0.98,
+      "sigma_white": 0.26,
+      "noise_bg": 4.63,
+      "detail_fg": 5.57,
+      "plateau": 0.0001
+    }
+  ]
+}
