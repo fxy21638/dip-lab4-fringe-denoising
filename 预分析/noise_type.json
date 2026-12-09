@@ -1,0 +1,128 @@
+[
+  {
+    "tag": "noisy",
+    "name": "01.bmp",
+    "impulse_pct": 0.004,
+    "kurt": 1.79,
+    "near0_pct": 14.61
+  },
+  {
+    "tag": "noisy",
+    "name": "2.bmp",
+    "impulse_pct": 0.012,
+    "kurt": 1.44,
+    "near0_pct": 7.98
+  },
+  {
+    "tag": "noisy",
+    "name": "3.bmp",
+    "impulse_pct": 0.01,
+    "kurt": 1.71,
+    "near0_pct": 12.98
+  },
+  {
+    "tag": "noisy",
+    "name": "5.bmp",
+    "impulse_pct": 0.102,
+    "kurt": 1.46,
+    "near0_pct": 6.07
+  },
+  {
+    "tag": "noisy",
+    "name": "6.bmp",
+    "impulse_pct": 0.05,
+    "kurt": 1.88,
+    "near0_pct": 12.58
+  },
+  {
+    "tag": "noisy",
+    "name": "7.bmp",
+    "impulse_pct": 0.006,
+    "kurt": 2.11,
+    "near0_pct": 19.35
+  },
+  {
+    "tag": "noisy",
+    "name": "8.bmp",
+    "impulse_pct": 0.023,
+    "kurt": 3.56,
+    "near0_pct": 36.52
+  },
+  {
+    "tag": "noisy",
+    "name": "9.bmp",
+    "impulse_pct": 0.004,
+    "kurt": 1.84,
+    "near0_pct": 16.15
+  },
+  {
+    "tag": "noisy",
+    "name": "10.bmp",
+    "impulse_pct": 0.006,
+    "kurt": 1.78,
+    "near0_pct": 15.12
+  },
+  {
+    "tag": "noisy",
+    "name": "11.bmp",
+    "impulse_pct": 0.012,
+    "kurt": 1.8,
+    "near0_pct": 15.78
+  },
+  {
+    "tag": "noisy",
+    "name": "12.bmp",
+    "impulse_pct": 0.006,
+    "kurt": 1.74,
+    "near0_pct": 14.06
+  },
+  {
+    "tag": "noisy",
+    "name": "01-1.bmp",
+    "impulse_pct": 0.0,
+    "kurt": 2.52,
+    "near0_pct": 19.37
+  },
+  {
+    "tag": "noisy",
+    "name": "3-1.bmp",
+    "impulse_pct": 0.001,
+    "kurt": 1.94,
+    "near0_pct": 8.24
+  },
+  {
+    "tag": "ideal",
+    "name": "00.bmp",
+    "impulse_pct": 0.165,
+    "kurt": 1.79,
+    "near0_pct": 14.95
+  },
+  {
+    "tag": "ideal",
+    "name": "01.bmp",
+    "impulse_pct": 0.047,
+    "kurt": 1.82,
+    "near0_pct": 14.73
+  },
+  {
+    "tag": "ideal",
+    "name": "03.bmp",
+    "impulse_pct": 0.158,
+    "kurt": 1.8,
+    "near0_pct": 16.03
+  },
+  {
+    "tag": "ideal",
+    "name": "00-1.bmp",
+    "impulse_pct": 0.0,
+    "kurt": 2.3,
+    "near0_pct": 21.67
+  },
+  {
+    "tag": "ideal",
+    "name": "03-1.bmp",
+    "impulse_pct": 0.0,
+    "kurt": 2.14,
+    "near0_pct": 18.31
+  }
+]
