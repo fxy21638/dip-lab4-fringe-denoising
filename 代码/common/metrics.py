@@ -66,35 +66,31 @@ def fringe_region_mask(img: np.ndarray) -> np.ndarray:
     return _active_mask(img)
 
 
-def sigma_flat(img: np.ndarray, block: int = 24, grad_thr: float | None = None) -> float:
-    """平坦区鲁棒噪声（1.4826·MAD of I - median5(I)），低梯度块取中位数。
+def sigma_flat(img: np.ndarray, block: int = 24, frac: float = 0.20) -> float:
+    """平坦区鲁棒噪声：1.4826·MAD(I − median5(I))，在**梯度最低的 frac 比例**块上取中位数。
 
-    grad_thr 为 None 时自动取全图梯度中位数的 0.5 倍，避免固定阈值在
-    不同噪声水平上失效（这是别人的实现里踩过的坑）。
+    v3 修正：原实现用"梯度均值 > 0.5×全图中位数就跳过"的门限，在噪声主导图
+    （01/3/7/8，噪声把梯度处处抬高）上一块都筛不出来，返回 nan。
+    改为按梯度排序取最低 frac 比例，保证任何图上都能返回有限值，且语义仍是"最平坦区域"。
     """
     from scipy.ndimage import median_filter
     a = img.astype(np.float64)
     r = a - median_filter(a, size=5)
     gy, gx = np.gradient(gaussian_filter(a, 1.0))
     g = np.hypot(gy, gx)
-    thr = 0.5 * np.median(g) if grad_thr is None else grad_thr
     H, W = a.shape
-    vals = []
-    gm = [g[y:y + block, x:x + block].mean()
-          for y in range(0, H - block + 1, block)
-          for x in range(0, W - block + 1, block)]
-    # 噪声主导的图上全局梯度都很大，绝对阈值会筛不出"平坦块"。
-    # 此时退化为"取梯度最低的 20% 块"，保证指标始终有定义（不回退为 nan）。
-    if thr is not None and gm and min(gm) > thr:
-        thr = float(np.percentile(gm, 20))
+    recs = []
     for y in range(0, H - block + 1, block):
         for x in range(0, W - block + 1, block):
-            if g[y:y + block, x:x + block].mean() > thr:
-                continue
             rv = r[y:y + block, x:x + block]
             m = np.median(rv)
-            vals.append(1.4826 * np.median(np.abs(rv - m)))
-    return float(np.median(vals)) if vals else float("nan")
+            recs.append((float(g[y:y + block, x:x + block].mean()),
+                         1.4826 * float(np.median(np.abs(rv - m)))))
+    if not recs:
+        return float("nan")
+    recs.sort(key=lambda t: t[0])
+    k = max(1, int(round(len(recs) * frac)))
+    return float(np.median([s for _, s in recs[:k]]))
 
 
 def eta_flat(img: np.ndarray, block: int = 32) -> float:

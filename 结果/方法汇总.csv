@@ -1,0 +1,6 @@
+﻿method,sigma_white_med,V_med,artifact_med,sigma_flat_med,time_med_s
+input,68.99,0.3888,0.0035,62.27,
+median,1.81,0.562,0.00056,1.48,3.8
+wavelet,0.0,0.381,0.0001,0.03,1.9
+sct,30.73,0.385,0.00448,32.04,3.0
+wff,0.71,0.473,0.00088,2.19,38.8

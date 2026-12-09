@@ -49,3 +49,18 @@ def test_preserves_varying_period():
         out = wff_filter(s)
         mse = np.mean((tgt - out) ** 2)
         assert 10 * np.log10(255 ** 2 / mse) > 28, f"T={T}"
+
+def test_kernel_alignment_regression():
+    """守卫：单核 + power=1 时必须几乎原样重建（防 FFT 卷积核对齐 bug 复发）。
+
+    历史上 `fft2(ker, s=shape)` 把核钉在画布左上角，各核 size 不同 → 输出平移量不同，
+    融合时互相错位，T=30 正弦的 PSNR 曾掉到 1.5 dB。单核（power=1 时权重会被除掉，
+    输出恰为 2Re(c_k)）去掉边界 64 px 后 NCC 必须 > 0.99。
+    """
+    T = 30.0
+    s = _sine(T=T, theta=0.0)
+    tgt = s - s.mean()
+    out = wff_filter(s, periods=(T,), n_orient=1, power=1.0)
+    b = 64
+    ncc = np.corrcoef(out[b:-b, b:-b].ravel(), tgt[b:-b, b:-b].ravel())[0, 1]
+    assert ncc > 0.99, f"NCC={ncc:.4f}"
