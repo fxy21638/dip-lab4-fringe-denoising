@@ -1,0 +1,7 @@
+id,version,PSNR_dB,circular_MAE_deg
+01,v6.1,22.163065,7.651036
+01,synthetic,9.655424,48.933109
+01,synthetic_WFT,15.197174,11.726417
+3,v6.1,19.976549,10.502714
+3,synthetic,9.060840,48.933109
+3,synthetic_WFT,12.719158,16.486595
