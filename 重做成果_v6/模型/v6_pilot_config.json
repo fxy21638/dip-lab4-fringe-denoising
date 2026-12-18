@@ -1,0 +1,30 @@
+{
+  "tag": "v6_pilot",
+  "train_ids": [
+    "3",
+    "ideal00",
+    "ideal01",
+    "ideal02",
+    "ideal03",
+    "ideal05"
+  ],
+  "val_ids": [
+    "01",
+    "ideal04"
+  ],
+  "steps": 1000,
+  "patch": 192,
+  "batch": 4,
+  "base": 16,
+  "lr": 0.0005,
+  "threads": 16,
+  "synth_prob": 0.25,
+  "val_every": 100,
+  "log_every": 25,
+  "loss": "full",
+  "seed": 20261218,
+  "init": "",
+  "warm_synth": false,
+  "best_step": 800,
+  "best_score": 25.470768102519788
+}

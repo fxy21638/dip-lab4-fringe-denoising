@@ -1,0 +1,18 @@
+
+ ideal04 synthetic corr noise mean/std in 0.495 0.35 disp mean 0.03703 sec 36.9
+ raw TTA8 mean 11.144 0.3101
+ w0.04/k0.4: PSNR11.782 SSIM0.3683 ratio0.9809
+ w0.06/k0.6: PSNR11.746 SSIM0.3664 ratio0.9847
+ w0.08/k0.8: PSNR11.730 SSIM0.3688 ratio0.9705
+ w0.10/k1.0: PSNR11.718 SSIM0.3710 ratio0.9544
+ w0.12/k1.2: PSNR11.708 SSIM0.3727 ratio0.9395
+ w0.15/k1.5: PSNR11.697 SSIM0.3741 ratio0.9210
+
+ ideal05 synthetic corr noise mean/std in 0.506 0.345 disp mean 0.03745 sec 37.0
+ raw TTA8 mean 10.971 0.2907
+ w0.04/k0.4: PSNR11.544 SSIM0.3427 ratio1.0263
+ w0.06/k0.6: PSNR11.507 SSIM0.3408 ratio1.0327
+ w0.08/k0.8: PSNR11.496 SSIM0.3434 ratio1.0149
+ w0.10/k1.0: PSNR11.486 SSIM0.3453 ratio0.9981
+ w0.12/k1.2: PSNR11.478 SSIM0.3464 ratio0.9846
+ w0.15/k1.5: PSNR11.470 SSIM0.3476 ratio0.9647

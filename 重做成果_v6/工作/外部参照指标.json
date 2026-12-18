@@ -1,0 +1,215 @@
+{
+  "note": "本机 v6_eval.image_metrics 复算，目标为老师 -1。重要更正：同学原推理的 Hann 窗端点0导致黑边；their_pipeline_black_border 是原口径历史值，同一路径清洁tile消融见 clean_*，两者不可混算。 U-Net逐图值已按best800权重重算；早先误抄了step700值。",
+  "classmate_v7_noTTA_original_pipeline_black_border": {
+    "01": {
+      "psnr": 21.3882,
+      "ssim": 0.8875,
+      "gradient_cosine": 0.9555,
+      "gradient_ratio": 0.9794,
+      "band_energy": 197.5935
+    },
+    "3": {
+      "psnr": 19.1891,
+      "ssim": 0.8343,
+      "gradient_cosine": 0.9485,
+      "gradient_ratio": 0.9895,
+      "band_energy": 275.7086
+    },
+    "ideal04": {
+      "psnr": 19.7777,
+      "ssim": 0.8744,
+      "gradient_cosine": 0.9436,
+      "gradient_ratio": 0.9832,
+      "band_energy": 260.9902
+    },
+    "ideal05": {
+      "psnr": 19.7865,
+      "ssim": 0.8739,
+      "gradient_cosine": 0.9419,
+      "gradient_ratio": 0.9843,
+      "band_energy": 257.5961
+    }
+  },
+  "classmate_old_baseline_original_pipeline_black_border": {
+    "ideal04": {
+      "psnr": 17.5088,
+      "ssim": 0.7859,
+      "gradient_cosine": 0.8831,
+      "gradient_ratio": 0.9849,
+      "band_energy": 226.0497
+    },
+    "ideal05": {
+      "psnr": 17.5829,
+      "ssim": 0.7889,
+      "gradient_cosine": 0.8816,
+      "gradient_ratio": 0.9875,
+      "band_energy": 224.0499
+    }
+  },
+  "same_tile_ablation_clean_noTTA": {
+    "ideal04": {
+      "psnr": 20.099826272857687,
+      "ssim": 0.875115798680379,
+      "gradient_cosine": 0.9521977305412292,
+      "gradient_ratio": 0.972093939781189,
+      "band_energy": 253.5328369140625
+    },
+    "ideal05": {
+      "psnr": 20.102943844077895,
+      "ssim": 0.874620837539263,
+      "gradient_cosine": 0.95059734582901,
+      "gradient_ratio": 0.9734408259391785,
+      "band_energy": 250.18463134765625
+    },
+    "01": {
+      "psnr": 21.38818256103182,
+      "ssim": 0.8874521425156667,
+      "gradient_cosine": 0.9554683566093445,
+      "gradient_ratio": 0.9793930649757385,
+      "band_energy": 197.59352111816406
+    },
+    "3": {
+      "psnr": 19.189051255044504,
+      "ssim": 0.8343366326349043,
+      "gradient_cosine": 0.9484967589378357,
+      "gradient_ratio": 0.989547073841095,
+      "band_energy": 275.7086486816406
+    }
+  },
+  "same_tile_ablation_clean_5way": {
+    "ideal04": {
+      "psnr": 20.3763634631021,
+      "ssim": 0.8964186771852094,
+      "gradient_cosine": 0.957422137260437,
+      "gradient_ratio": 0.9678969383239746,
+      "band_energy": 249.61305236816406
+    },
+    "ideal05": {
+      "psnr": 20.404331260008295,
+      "ssim": 0.8972661409258295,
+      "gradient_cosine": 0.9562531113624573,
+      "gradient_ratio": 0.9684430360794067,
+      "band_energy": 246.05349731445312
+    },
+    "01": {
+      "psnr": 21.66830326817643,
+      "ssim": 0.9140639752938384,
+      "gradient_cosine": 0.9603893756866455,
+      "gradient_ratio": 0.9727440476417542,
+      "band_energy": 194.16241455078125
+    },
+    "3": {
+      "psnr": 19.443670338447305,
+      "ssim": 0.8597135583051531,
+      "gradient_cosine": 0.9538024663925171,
+      "gradient_ratio": 0.9838196039199829,
+      "band_energy": 271.14404296875
+    }
+  },
+  "same_tile_ablation_clean_8way": {
+    "ideal04": {
+      "psnr": 20.397196717057092,
+      "ssim": 0.8980659427638434,
+      "gradient_cosine": 0.9577911496162415,
+      "gradient_ratio": 0.9675609469413757,
+      "band_energy": 249.23316955566406
+    },
+    "ideal05": {
+      "psnr": 20.427331526434834,
+      "ssim": 0.8990408614095042,
+      "gradient_cosine": 0.956693172454834,
+      "gradient_ratio": 0.9679245352745056,
+      "band_energy": 245.6078338623047
+    },
+    "01": {
+      "psnr": 21.68874080948655,
+      "ssim": 0.916088473214789,
+      "gradient_cosine": 0.9607445001602173,
+      "gradient_ratio": 0.9723021388053894,
+      "band_energy": 193.91200256347656
+    },
+    "3": {
+      "psnr": 19.461659355682677,
+      "ssim": 0.8616721230908989,
+      "gradient_cosine": 0.9541542530059814,
+      "gradient_ratio": 0.9836050868034363,
+      "band_energy": 270.87933349609375
+    }
+  },
+  "same_tile_ablation_clean_8way_usm04": {
+    "ideal04": {
+      "psnr": 20.58669457663926,
+      "ssim": 0.9011692207451227,
+      "gradient_cosine": 0.9584447145462036,
+      "gradient_ratio": 0.9947644472122192,
+      "band_energy": 293.4122314453125
+    },
+    "ideal05": {
+      "psnr": 20.610330003206943,
+      "ssim": 0.9014637302098503,
+      "gradient_cosine": 0.9573355317115784,
+      "gradient_ratio": 0.9956961274147034,
+      "band_energy": 289.5165100097656
+    },
+    "01": {
+      "psnr": 21.905697197282244,
+      "ssim": 0.9167523351396156,
+      "gradient_cosine": 0.9614756107330322,
+      "gradient_ratio": 0.9988483786582947,
+      "band_energy": 228.2423858642578
+    },
+    "3": {
+      "psnr": 19.676660683324755,
+      "ssim": 0.8664324357652253,
+      "gradient_cosine": 0.955268919467926,
+      "gradient_ratio": 1.0075664520263672,
+      "band_energy": 313.9333190917969
+    }
+  },
+  "our_v61_restored_unseen4": {
+    "01": {
+      "psnr": 22.163065226264425,
+      "ssim": 0.9353323285395875,
+      "gradient_cosine": 0.9624725580215454,
+      "gradient_ratio": 0.9639289379119873,
+      "band_energy": 231.91116333007812
+    },
+    "3": {
+      "psnr": 19.976548977867715,
+      "ssim": 0.8913506867969535,
+      "gradient_cosine": 0.957847535610199,
+      "gradient_ratio": 0.962036669254303,
+      "band_energy": 327.1328125
+    },
+    "ideal04": {
+      "psnr": 20.786866971644958,
+      "ssim": 0.9178917416497592,
+      "gradient_cosine": 0.9591154456138611,
+      "gradient_ratio": 0.9663126468658447,
+      "band_energy": 298.3234558105469
+    },
+    "ideal05": {
+      "psnr": 20.806318715764426,
+      "ssim": 0.9195829815261949,
+      "gradient_cosine": 0.9579858183860779,
+      "gradient_ratio": 0.966256856918335,
+      "band_energy": 293.81390380859375
+    }
+  },
+  "our_pilot_Unet_best800": {
+    "01": {
+      "psnr": 11.824475388592287,
+      "ssim": 0.5627768455773685,
+      "gradient_cosine": 0.5715577006340027,
+      "gradient_ratio": 1.1651947498321533,
+      "band_energy": 200.67489624023438
+    },
+    "ideal04": {
+      "psnr": 14.085228580318132,
+      "ssim": 0.6888147662290892,
+      "gradient_cosine": 0.7171128988265991,
+      "gradient_ratio": 0.9587806463241577,
+      "band_energy": 203.4566650390625
+    }
+  }
+}

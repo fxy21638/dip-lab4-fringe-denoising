@@ -1,0 +1,15 @@
+{
+  "checkpoint": "D:\\05-个人数据\\知识库\\100-课程\\数字图像处理\\实验四\\重做成果_v6\\模型\\classmate_v7_init.pth",
+  "out": "D:\\05-个人数据\\知识库\\100-课程\\数字图像处理\\实验四\\重做成果_v6\\结果\\最终交付\\数据版",
+  "tags": "",
+  "tile": 128,
+  "overlap": 32,
+  "no_tta": false,
+  "usm": 0.4,
+  "usm_sigma": 1.0,
+  "batch": 32,
+  "threads": 16,
+  "checkpoint_sha256": "ea7a79e3c05f2d753a5df431e9d8a9f4afc916c0fb4708d94328fa70fc8c4442",
+  "elapsed_s": 542.9,
+  "n_tags": 17
+}

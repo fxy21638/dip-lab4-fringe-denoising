@@ -1,0 +1,36 @@
+
+### ideal04
+{'sigma_t': 1.5, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 1.0} time=3.4s PSNR=20.302 SSIM=0.8974 cos=0.9579 ratio=0.9662 band=242.4
+{'sigma_t': 2.2, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 1.0} time=4.9s PSNR=20.118 SSIM=0.8916 cos=0.9560 ratio=0.9442 band=217.2
+{'sigma_t': 2.2, 'sigma_n': 0.55, 'p': 4, 'alpha_pow': 1.0} time=6.2s PSNR=19.966 SSIM=0.8864 cos=0.9549 ratio=0.9384 band=205.3
+{'sigma_t': 3.0, 'sigma_n': 0.6, 'p': 4, 'alpha_pow': 1.0} time=6.0s PSNR=19.682 SSIM=0.8750 cos=0.9509 ratio=0.9095 band=179.5
+{'sigma_t': 2.2, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 0.5} time=6.8s PSNR=19.935 SSIM=0.8868 cos=0.9541 ratio=0.9291 band=199.9
+{'sigma_t': 2.2, 'sigma_n': 0.55, 'p': 2, 'alpha_pow': 1.0} time=4.3s PSNR=19.853 SSIM=0.8813 cos=0.9535 ratio=0.9304 band=193.7
+{'sigma_t': 1.8, 'sigma_n': 0.25, 'p': 2, 'alpha_pow': 1.0} time=4.3s PSNR=20.189 SSIM=0.8934 cos=0.9568 ratio=0.9528 band=224.1
+
+### ideal05
+{'sigma_t': 1.5, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 1.0} time=3.6s PSNR=20.339 SSIM=0.8985 cos=0.9568 ratio=0.9669 band=239.5
+{'sigma_t': 2.2, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 1.0} time=5.4s PSNR=20.162 SSIM=0.8931 cos=0.9551 ratio=0.9447 band=214.8
+{'sigma_t': 2.2, 'sigma_n': 0.55, 'p': 4, 'alpha_pow': 1.0} time=5.8s PSNR=20.014 SSIM=0.8880 cos=0.9539 ratio=0.9388 band=203.1
+{'sigma_t': 3.0, 'sigma_n': 0.6, 'p': 4, 'alpha_pow': 1.0} time=4.0s PSNR=19.738 SSIM=0.8772 cos=0.9501 ratio=0.9096 band=177.8
+{'sigma_t': 2.2, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 0.5} time=3.2s PSNR=19.982 SSIM=0.8886 cos=0.9533 ratio=0.9292 band=197.3
+{'sigma_t': 2.2, 'sigma_n': 0.55, 'p': 2, 'alpha_pow': 1.0} time=4.2s PSNR=19.903 SSIM=0.8832 cos=0.9526 ratio=0.9307 band=191.8
+{'sigma_t': 1.8, 'sigma_n': 0.25, 'p': 2, 'alpha_pow': 1.0} time=2.4s PSNR=20.230 SSIM=0.8947 cos=0.9558 ratio=0.9534 band=221.6
+
+### 01
+{'sigma_t': 1.5, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 1.0} time=2.7s PSNR=21.585 SSIM=0.9158 cos=0.9609 ratio=0.9710 band=188.6
+{'sigma_t': 2.2, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 1.0} time=3.2s PSNR=21.387 SSIM=0.9119 cos=0.9590 ratio=0.9495 band=169.0
+{'sigma_t': 2.2, 'sigma_n': 0.55, 'p': 4, 'alpha_pow': 1.0} time=3.1s PSNR=21.222 SSIM=0.9078 cos=0.9578 ratio=0.9439 band=159.7
+{'sigma_t': 3.0, 'sigma_n': 0.6, 'p': 4, 'alpha_pow': 1.0} time=3.9s PSNR=20.922 SSIM=0.8991 cos=0.9537 ratio=0.9155 band=139.6
+{'sigma_t': 2.2, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 0.5} time=3.1s PSNR=21.199 SSIM=0.9092 cos=0.9572 ratio=0.9346 band=155.7
+{'sigma_t': 2.2, 'sigma_n': 0.55, 'p': 2, 'alpha_pow': 1.0} time=2.8s PSNR=21.099 SSIM=0.9038 cos=0.9563 ratio=0.9360 band=150.6
+{'sigma_t': 1.8, 'sigma_n': 0.25, 'p': 2, 'alpha_pow': 1.0} time=2.2s PSNR=21.461 SSIM=0.9129 cos=0.9598 ratio=0.9579 band=174.3
+
+### 3
+{'sigma_t': 1.5, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 1.0} time=2.5s PSNR=19.419 SSIM=0.8621 cos=0.9544 ratio=0.9820 band=264.8
+{'sigma_t': 2.2, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 1.0} time=3.1s PSNR=19.254 SSIM=0.8567 cos=0.9526 ratio=0.9616 band=239.7
+{'sigma_t': 2.2, 'sigma_n': 0.55, 'p': 4, 'alpha_pow': 1.0} time=3.2s PSNR=19.125 SSIM=0.8512 cos=0.9514 ratio=0.9568 band=227.8
+{'sigma_t': 3.0, 'sigma_n': 0.6, 'p': 4, 'alpha_pow': 1.0} time=3.9s PSNR=18.871 SSIM=0.8402 cos=0.9476 ratio=0.9298 band=201.6
+{'sigma_t': 2.2, 'sigma_n': 0.35, 'p': 4, 'alpha_pow': 0.5} time=3.2s PSNR=19.085 SSIM=0.8526 cos=0.9508 ratio=0.9455 band=220.7
+{'sigma_t': 2.2, 'sigma_n': 0.55, 'p': 2, 'alpha_pow': 1.0} time=2.7s PSNR=19.024 SSIM=0.8455 cos=0.9500 ratio=0.9500 band=216.1
+{'sigma_t': 1.8, 'sigma_n': 0.25, 'p': 2, 'alpha_pow': 1.0} time=2.3s PSNR=19.313 SSIM=0.8578 cos=0.9533 ratio=0.9700 band=246.5

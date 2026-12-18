@@ -1,0 +1,13 @@
+01 {'psnr': 22.1058, 'ssim': 0.9335, 'gradient_cosine': 0.9621, 'gradient_ratio': 0.9886, 'band_energy': 231.8828}
+3 {'psnr': 19.8877, 'ssim': 0.8893, 'gradient_cosine': 0.9568, 'gradient_ratio': 0.9878, 'band_energy': 320.0466}
+ideal04 {'psnr': 20.7516, 'ssim': 0.9162, 'gradient_cosine': 0.9589, 'gradient_ratio': 0.9852, 'band_energy': 297.1362}
+ideal05 {'psnr': 20.7726, 'ssim': 0.9178, 'gradient_cosine': 0.9578, 'gradient_ratio': 0.9856, 'band_energy': 292.9042}
+2 done 0.6 sec
+5 done 0.7 sec
+6 done 0.5 sec
+7 done 0.7 sec
+8 done 0.7 sec
+9 done 0.3 sec
+10 done 0.4 sec
+11 done 0.4 sec
+12 done 0.4 sec

@@ -1,0 +1,16 @@
+
+### 01
+tv0     psnr 21.906 ssim 0.9168 cos 0.9615 ratio 0.9988 band 228.2
+tv0.01  psnr 21.949 ssim 0.9271 cos 0.9617 ratio 0.9845 band 216.4
+tv0.015 psnr 21.953 ssim 0.9280 cos 0.9617 ratio 0.9797 band 211.3
+tv0.02  psnr 21.951 ssim 0.9283 cos 0.9616 ratio 0.9757 band 206.8
+tv0.025 psnr 21.943 ssim 0.9276 cos 0.9615 ratio 0.9602 band 199.8
+tv0.03  psnr 21.929 ssim 0.9276 cos 0.9614 ratio 0.9727 band 200.2
+
+### 3
+tv0     psnr 19.677 ssim 0.8664 cos 0.9553 ratio 1.0076 band 313.9
+tv0.01  psnr 19.707 ssim 0.8780 cos 0.9555 ratio 0.9942 band 299.1
+tv0.015 psnr 19.711 ssim 0.8794 cos 0.9556 ratio 0.9873 band 292.2
+tv0.02  psnr 19.704 ssim 0.8780 cos 0.9554 ratio 0.9885 band 288.4
+tv0.025 psnr 19.706 ssim 0.8790 cos 0.9555 ratio 0.9804 band 281.6
+tv0.03  psnr 19.702 ssim 0.8790 cos 0.9555 ratio 0.9729 band 275.7

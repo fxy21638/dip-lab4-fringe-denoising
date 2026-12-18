@@ -1,0 +1,22 @@
+ideal04 66.6s {'clean_noTTA': (20.0998, 0.8751), 'clean_5way': (20.3764, 0.8964), 'clean_8way': (20.3972, 0.8981), 'clean_8way_usm04': (20.5867, 0.9012)}
+ideal05 61.9s {'clean_noTTA': (20.1029, 0.8746), 'clean_5way': (20.4043, 0.8973), 'clean_8way': (20.4273, 0.899), 'clean_8way_usm04': (20.6103, 0.9015)}
+01 62.4s {'clean_noTTA': (21.3882, 0.8875), 'clean_5way': (21.6683, 0.9141), 'clean_8way': (21.6887, 0.9161), 'clean_8way_usm04': (21.9057, 0.9168)}
+3 58.2s {'clean_noTTA': (19.1891, 0.8343), 'clean_5way': (19.4437, 0.8597), 'clean_8way': (19.4617, 0.8617), 'clean_8way_usm04': (19.6767, 0.8664)}
+
+ val0405
+clean_noTTA PSNR 20.1014 SSIM 0.87487 gradcos 0.9514
+clean_5way PSNR 20.3903 SSIM 0.89684 gradcos 0.95684
+clean_8way PSNR 20.4123 SSIM 0.89855 gradcos 0.95724
+clean_8way_usm04 PSNR 20.5985 SSIM 0.90132 gradcos 0.95789
+
+ external0103
+clean_noTTA PSNR 20.2886 SSIM 0.86089 gradcos 0.95198
+clean_5way PSNR 20.556 SSIM 0.88689 gradcos 0.9571
+clean_8way PSNR 20.5752 SSIM 0.88888 gradcos 0.95745
+clean_8way_usm04 PSNR 20.7912 SSIM 0.89159 gradcos 0.95837
+
+ all4
+clean_noTTA PSNR 20.195 SSIM 0.86788 gradcos 0.95169
+clean_5way PSNR 20.4732 SSIM 0.89187 gradcos 0.95697
+clean_8way PSNR 20.4937 SSIM 0.89372 gradcos 0.95735
+clean_8way_usm04 PSNR 20.6948 SSIM 0.89645 gradcos 0.95813

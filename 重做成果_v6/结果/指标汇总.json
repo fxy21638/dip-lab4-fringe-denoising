@@ -1,0 +1,143 @@
+{
+  "完全外部未见2对": {
+    "输入原图": {
+      "psnr": 7.3086,
+      "ssim": 0.01941,
+      "gradient_cosine": 0.08023,
+      "gradient_ratio": 1.05311,
+      "center_psnr": 7.98169,
+      "center_ssim": 0.02081,
+      "center_gradient_cosine": 0.08121
+    },
+    "高斯σ4.5（下界）": {
+      "psnr": 9.9633,
+      "ssim": 0.30519,
+      "gradient_cosine": 0.33586,
+      "gradient_ratio": 0.09058,
+      "center_psnr": 10.96553,
+      "center_ssim": 0.35675,
+      "center_gradient_cosine": 0.35069
+    },
+    "v2旧交付": {
+      "psnr": 9.79338,
+      "ssim": 0.29984,
+      "gradient_cosine": 0.2633,
+      "gradient_ratio": 0.04205,
+      "center_psnr": 10.84213,
+      "center_ssim": 0.34747,
+      "center_gradient_cosine": 0.30885
+    },
+    "v6.0（恢复前）": {
+      "psnr": 20.79118,
+      "ssim": 0.89159,
+      "gradient_cosine": 0.95837,
+      "gradient_ratio": 1.00321,
+      "center_psnr": 22.79978,
+      "center_ssim": 0.9246,
+      "center_gradient_cosine": 0.97124
+    },
+    "v6.1（推荐恢复版）": {
+      "psnr": 21.06981,
+      "ssim": 0.91334,
+      "gradient_cosine": 0.96016,
+      "gradient_ratio": 0.96298,
+      "center_psnr": 23.18033,
+      "center_ssim": 0.94354,
+      "center_gradient_cosine": 0.9725
+    }
+  },
+  "未参训4对_含验证": {
+    "输入原图": {
+      "psnr": 7.60827,
+      "ssim": 0.02536,
+      "gradient_cosine": 0.09197,
+      "gradient_ratio": 0.97005,
+      "center_psnr": 8.75973,
+      "center_ssim": 0.03705,
+      "center_gradient_cosine": 0.12985
+    },
+    "高斯σ4.5（下界）": {
+      "psnr": 10.25331,
+      "ssim": 0.30129,
+      "gradient_cosine": 0.31926,
+      "gradient_ratio": 0.09598,
+      "center_psnr": 11.91608,
+      "center_ssim": 0.43945,
+      "center_gradient_cosine": 0.37582
+    },
+    "v2旧交付": {
+      "psnr": 10.2158,
+      "ssim": 0.29526,
+      "gradient_cosine": 0.23793,
+      "gradient_ratio": 0.05148,
+      "center_psnr": 11.82211,
+      "center_ssim": 0.432,
+      "center_gradient_cosine": 0.3363
+    },
+    "v6.0（恢复前）": {
+      "psnr": 20.69485,
+      "ssim": 0.89645,
+      "gradient_cosine": 0.95813,
+      "gradient_ratio": 0.99922,
+      "center_psnr": 23.52927,
+      "center_ssim": 0.92922,
+      "center_gradient_cosine": 0.97287
+    },
+    "v6.1（推荐恢复版）": {
+      "psnr": 20.9332,
+      "ssim": 0.91604,
+      "gradient_cosine": 0.95936,
+      "gradient_ratio": 0.96463,
+      "center_psnr": 23.92304,
+      "center_ssim": 0.95302,
+      "center_gradient_cosine": 0.97412
+    }
+  },
+  "全部8对": {
+    "输入原图": {
+      "psnr": 7.78917,
+      "ssim": 0.02829,
+      "gradient_cosine": 0.09591,
+      "gradient_ratio": 0.95625,
+      "center_psnr": 9.17076,
+      "center_ssim": 0.04463,
+      "center_gradient_cosine": 0.14342
+    },
+    "高斯σ4.5（下界）": {
+      "psnr": 10.46419,
+      "ssim": 0.31161,
+      "gradient_cosine": 0.30583,
+      "gradient_ratio": 0.10291,
+      "center_psnr": 12.45647,
+      "center_ssim": 0.49787,
+      "center_gradient_cosine": 0.37517
+    },
+    "v2旧交付": {
+      "psnr": 10.51582,
+      "ssim": 0.30786,
+      "gradient_cosine": 0.22255,
+      "gradient_ratio": 0.05893,
+      "center_psnr": 12.4587,
+      "center_ssim": 0.49586,
+      "center_gradient_cosine": 0.33898
+    },
+    "v6.0（恢复前）": {
+      "psnr": 20.88085,
+      "ssim": 0.90138,
+      "gradient_cosine": 0.95892,
+      "gradient_ratio": 0.99688,
+      "center_psnr": 24.09117,
+      "center_ssim": 0.93212,
+      "center_gradient_cosine": 0.97338
+    },
+    "v6.1（推荐恢复版）": {
+      "psnr": 21.11468,
+      "ssim": 0.92059,
+      "gradient_cosine": 0.95994,
+      "gradient_ratio": 0.96407,
+      "center_psnr": 24.4883,
+      "center_ssim": 0.95865,
+      "center_gradient_cosine": 0.97462
+    }
+  }
+}

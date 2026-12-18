@@ -1,0 +1,48 @@
+TARGET WRAP EVIDENCE
+01 jumps>120: 88091 (1.9130%) lo->hi 43777 hi->lo 44314 p99.9abs 253.0 medianabs 3.0 le2%/ge253% 1.32 0.87
+3 jumps>120: 125978 (2.7357%) lo->hi 63503 hi->lo 62475 p99.9abs 254.0 medianabs 2.0 le2%/ge253% 4.97 3.25
+ideal00 jumps>120: 104643 (2.2724%) lo->hi 52367 hi->lo 52276 p99.9abs 254.0 medianabs 2.0 le2%/ge253% 1.92 1.35
+ideal01 jumps>120: 91585 (1.9889%) lo->hi 45849 hi->lo 45736 p99.9abs 253.0 medianabs 3.0 le2%/ge253% 1.29 0.87
+ideal02 jumps>120: 111014 (2.4108%) lo->hi 55577 hi->lo 55437 p99.9abs 254.0 medianabs 3.0 le2%/ge253% 1.81 1.25
+ideal03 jumps>120: 109513 (2.3782%) lo->hi 54795 hi->lo 54718 p99.9abs 254.0 medianabs 3.0 le2%/ge253% 1.69 1.12
+ideal04 jumps>120: 113841 (2.4722%) lo->hi 57072 hi->lo 56769 p99.9abs 254.0 medianabs 3.0 le2%/ge253% 1.98 1.26
+ideal05 jumps>120: 112499 (2.4430%) lo->hi 56737 hi->lo 55762 p99.9abs 253.0 medianabs 3.0 le2%/ge253% 1.64 1.11
+
+RAW STATS
+01       mean/std  118.0/ 73.4 skew  0.08 kurt -1.16 zero  5.4% sat  0.1% lag1 0.018 lag2 0.009 lag3 0.006
+3        mean/std  118.1/ 79.9 skew  0.07 kurt -1.34 zero  7.1% sat  0.1% lag1 0.010 lag2 0.004 lag3 0.003
+ideal00  mean/std  121.0/ 77.6 skew -0.01 kurt -1.29 zero  7.1% sat  0.1% lag1 0.026 lag2 0.023 lag3 0.023
+ideal01  mean/std  116.8/ 72.9 skew  0.01 kurt -1.13 zero  8.2% sat  0.1% lag1 0.008 lag2 0.011 lag3 0.007
+ideal02  mean/std  121.4/ 76.6 skew -0.06 kurt -1.26 zero  8.5% sat  0.1% lag1 0.007 lag2 0.007 lag3 0.004
+ideal03  mean/std  121.7/ 75.9 skew -0.07 kurt -1.24 zero  8.3% sat  0.1% lag1 0.012 lag2 0.012 lag3 0.008
+ideal04  mean/std  115.6/ 75.9 skew  0.05 kurt -1.24 zero  8.6% sat  0.1% lag1 0.009 lag2 0.008 lag3 0.007
+ideal05  mean/std  116.6/ 72.8 skew  0.00 kurt -1.13 zero  8.5% sat  0.1% lag1 0.007 lag2 0.007 lag3 0.003
+2        mean/std  117.6/ 79.3 skew  0.12 kurt -1.34 zero  4.9% sat  0.2% lag1 0.046 lag2 0.033 lag3 0.026
+5        mean/std  104.2/ 81.4 skew  0.12 kurt -1.40 zero 21.2% sat  0.0% lag1 0.057 lag2 0.057 lag3 0.053
+6        mean/std  105.5/ 76.1 skew  0.13 kurt -1.21 zero 15.9% sat  0.0% lag1 0.051 lag2 0.051 lag3 0.050
+7        mean/std  127.7/ 70.2 skew -0.16 kurt -1.04 zero  4.1% sat  0.1% lag1 0.020 lag2 0.009 lag3 0.006
+8        mean/std  135.3/ 63.1 skew -0.35 kurt -0.61 zero  2.3% sat  0.1% lag1 0.030 lag2 0.018 lag3 0.014
+9        mean/std  129.4/ 74.9 skew -0.04 kurt -1.23 zero  0.4% sat  0.4% lag1 0.551 lag2 0.262 lag3 0.096
+10       mean/std  127.0/ 77.0 skew  0.01 kurt -1.29 zero  0.5% sat  0.5% lag1 0.506 lag2 0.203 lag3 0.049
+11       mean/std  128.1/ 76.5 skew -0.01 kurt -1.28 zero  0.4% sat  0.5% lag1 0.413 lag2 0.116 lag3 0.014
+12       mean/std  126.3/ 76.6 skew  0.03 kurt -1.28 zero  0.5% sat  0.5% lag1 0.474 lag2 0.167 lag3 0.034
+
+PAIRED RESIDUAL (raw-target) moments & |res| vs target corr
+01       std 98.8 skew -0.15 kurt -0.05 inner-kurt -0.07 corr(|res|,target) -0.004
+3        std 121.8 skew -0.08 kurt -0.50 inner-kurt -0.53 corr(|res|,target) -0.022
+ideal00  std 102.8 skew -0.09 kurt 0.08 inner-kurt 0.19 corr(|res|,target) -0.001
+ideal01  std 97.3 skew -0.05 kurt 0.08 inner-kurt 0.24 corr(|res|,target) 0.044
+ideal02  std 102.9 skew -0.10 kurt -0.03 inner-kurt 0.07 corr(|res|,target) -0.026
+ideal03  std 99.6 skew -0.13 kurt 0.11 inner-kurt 0.17 corr(|res|,target) -0.056
+ideal04  std 103.7 skew -0.07 kurt -0.02 inner-kurt 0.06 corr(|res|,target) 0.012
+ideal05  std 100.2 skew -0.11 kurt 0.04 inner-kurt 0.12 corr(|res|,target) 0.018
+
+RESIDUAL STD BY TARGET INTENSITY BIN (multiplicative would strongly rise with bins)
+01 {'0-64': 76.0, '64-128': 66.2, '128-192': 66.6, '192-256': 76.1}
+3 {'0-64': 79.2, '64-128': 67.5, '128-192': 67.9, '192-256': 79.3}
+ideal00 {'0-64': 77.8, '64-128': 60.3, '128-192': 60.9, '192-256': 79.1}
+ideal01 {'0-64': 76.8, '64-128': 56.2, '128-192': 62.8, '192-256': 74.4}
+ideal02 {'0-64': 74.9, '64-128': 60.4, '128-192': 61.0, '192-256': 77.3}
+ideal03 {'0-64': 74.8, '64-128': 61.6, '128-192': 59.7, '192-256': 76.7}
+ideal04 {'0-64': 77.3, '64-128': 61.3, '128-192': 61.7, '192-256': 76.2}
+ideal05 {'0-64': 74.8, '64-128': 58.3, '128-192': 58.9, '192-256': 74.6}

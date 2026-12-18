@@ -1,0 +1,30 @@
+
+### ideal04 target rough (0.05952, 0.10051, 0.0472) final (0.03311, 0.06671, 0.04695) final metrics {'psnr': 20.5867, 'ssim': 0.9012, 'gradient_cosine': 0.9584, 'gradient_ratio': 0.9948, 'band_energy': 293.4122}
+gauss0.3         psnr 20.582 ssim 0.9010 cos 0.9585 ratio 0.9943 edge-lap 0.03277 hf 0.0662
+gauss0.45        psnr 20.447 ssim 0.8992 cos 0.9582 ratio 0.9822 edge-lap 0.02681 hf 0.0581
+gauss0.6         psnr 20.095 ssim 0.8905 cos 0.9568 ratio 0.9655 edge-lap 0.01904 hf 0.0484
+gauss0.8         psnr 19.622 ssim 0.8751 cos 0.9530 ratio 0.9444 edge-lap 0.01210 hf 0.0399
+median3          psnr 20.592 ssim 0.9059 cos 0.9582 ratio 0.9679 edge-lap 0.03148 hf 0.0606
+median5          psnr 20.151 ssim 0.8942 cos 0.9521 ratio 0.9146 edge-lap 0.02871 hf 0.0532
+tv0.005          psnr 20.610 ssim 0.9073 cos 0.9585 ratio 0.9889 edge-lap 0.03252 hf 0.0654
+tv0.01           psnr 20.624 ssim 0.9094 cos 0.9586 ratio 0.9823 edge-lap 0.03194 hf 0.0641
+tv0.02           psnr 20.626 ssim 0.9100 cos 0.9585 ratio 0.9684 edge-lap 0.03098 hf 0.0620
+tv0.03           psnr 20.608 ssim 0.9085 cos 0.9583 ratio 0.9551 edge-lap 0.03021 hf 0.0602
+bilateral c0.02  psnr 20.555 ssim 0.8922 cos 0.9577 ratio 0.9767 edge-lap 0.03336 hf 0.0667
+bilateral c0.035 psnr 20.477 ssim 0.8807 cos 0.9556 ratio 0.9583 edge-lap 0.03352 hf 0.0663
+bilateral c0.05  psnr 20.371 ssim 0.8701 cos 0.9530 ratio 0.9423 edge-lap 0.03412 hf 0.0660
+
+### ideal05 target rough (0.05966, 0.09987, 0.04658) final (0.03351, 0.06635, 0.04638) final metrics {'psnr': 20.6103, 'ssim': 0.9015, 'gradient_cosine': 0.9573, 'gradient_ratio': 0.9957, 'band_energy': 289.5165}
+gauss0.3         psnr 20.605 ssim 0.9013 cos 0.9574 ratio 0.9952 edge-lap 0.03318 hf 0.0659
+gauss0.45        psnr 20.475 ssim 0.9001 cos 0.9571 ratio 0.9829 edge-lap 0.02717 hf 0.0578
+gauss0.6         psnr 20.129 ssim 0.8921 cos 0.9557 ratio 0.9659 edge-lap 0.01931 hf 0.0481
+gauss0.8         psnr 19.661 ssim 0.8771 cos 0.9519 ratio 0.9443 edge-lap 0.01226 hf 0.0396
+median3          psnr 20.623 ssim 0.9073 cos 0.9572 ratio 0.9681 edge-lap 0.03171 hf 0.0602
+median5          psnr 20.191 ssim 0.8961 cos 0.9513 ratio 0.9137 edge-lap 0.02886 hf 0.0527
+tv0.005          psnr 20.636 ssim 0.9088 cos 0.9575 ratio 0.9886 edge-lap 0.03290 hf 0.0650
+tv0.01           psnr 20.649 ssim 0.9110 cos 0.9575 ratio 0.9817 edge-lap 0.03231 hf 0.0637
+tv0.02           psnr 20.652 ssim 0.9117 cos 0.9574 ratio 0.9686 edge-lap 0.03129 hf 0.0616
+tv0.03           psnr 20.635 ssim 0.9103 cos 0.9572 ratio 0.9549 edge-lap 0.03048 hf 0.0598
+bilateral c0.02  psnr 20.581 ssim 0.8941 cos 0.9565 ratio 0.9773 edge-lap 0.03371 hf 0.0664
+bilateral c0.035 psnr 20.506 ssim 0.8831 cos 0.9545 ratio 0.9581 edge-lap 0.03379 hf 0.0659
+bilateral c0.05  psnr 20.398 ssim 0.8723 cos 0.9518 ratio 0.9414 edge-lap 0.03430 hf 0.0655
